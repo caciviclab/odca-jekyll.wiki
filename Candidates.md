@@ -5,7 +5,7 @@ https://docs.google.com/spreadsheets/d/1vJR8GR5Bk3bUQXziPiQe7to1O-QEm-_5GfD7hPjp
 
 | Header from spreadsheet | Description |
 |---|---|
-| election_name | The locale (city or county) and the date of the election |
+| election_name | The locale (city or county) and the date of the election; if your ballot does not already exist in the spreadsheet, you can add it. |
 | Candidate | The name of the candidate as it appears on their campaign materials |
 | FPPC# | A unique identifying number for the candidate's committee (not the candidate themselves); issued by FPPC once the candidate has submitted a Statement of Organization Recipient Committee (Form 410) |
 | Committee Name | The name of the committee for the candidate's campaign for this election (This committee name will likely include the candidate's name, office they're running for, and the year) |
